@@ -4,13 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — Chess Ladder</title>
-  <!-- Load Tailwind CSS for responsive utilities -->
+  <!-- Load Tailwind CSS for responsive layout and utilities -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Load Inter font -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <script>
+    // Configure Chess Ladder design tokens
     tailwind.config = {
       theme: {
         extend: {
@@ -26,15 +27,14 @@
               text: '#1f2a24',
               muted: '#5a6a62',
               border: '#e2e6e1',
-            }
-          }
-        }
-      }
+            },
+          },
+        },
+      },
     };
   </script>
 </head>
 <body class="bg-brand-bg text-brand-text font-sans antialiased leading-relaxed min-h-screen flex flex-col">
-
   <!-- Header Banner -->
   <header class="bg-gradient-to-br from-brand-green to-brand-green-dark text-white text-center px-6 pt-14 pb-20 sm:pt-16 sm:pb-24 border-b-[6px] border-brand-peach">
     <div class="max-w-3xl mx-auto">
@@ -53,7 +53,6 @@
   <!-- Main Content Card -->
   <main class="w-full max-w-[780px] mx-auto px-4 sm:px-6 -mt-10 sm:-mt-12 mb-16 flex-grow">
     <article class="bg-white border border-brand-border rounded-2xl p-6 sm:p-10 shadow-lg shadow-brand-text/5">
-      
       <!-- Intro -->
       <p class="text-base sm:text-[1.05rem] text-brand-text pb-6 mb-7 border-b border-brand-border">
         <strong>Chess Ladder</strong> (&ldquo;the app&rdquo;) is a chess game for Android. This policy explains what the app does with your information.
@@ -65,9 +64,12 @@
           <span class="inline-block w-2 h-2 bg-brand-peach rounded-sm flex-shrink-0"></span>
           What we collect
         </h2>
-        <div class="bg-[#eef4f0] border-l-4 border-brand-green rounded-lg p-4 sm:p-5 text-brand-text">
-          We do not collect your personal information ourselves. The app has no account and no analytics, and it does not send your name, progress or games anywhere.
+        <div class="bg-[#eef4f0] border-l-4 border-brand-green rounded-lg p-4 sm:p-5 text-brand-text mb-3">
+          We do not collect your personal information ourselves. The app has no account of its own, no analytics and no server, and it does not send your name, progress or games to us.
         </div>
+        <p class="text-brand-text">
+          If you choose to sign in with Google Play Games (see below), your progress and scores are stored by Google. We never receive them.
+        </p>
       </section>
 
       <!-- Advertising -->
@@ -77,7 +79,7 @@
           Advertising
         </h2>
         <p class="text-brand-text mb-3">
-          The app shows ads from Google AdMob (Google LLC): short optional videos you can watch for free coins, and occasional full-screen ads before a game starts. These can be switched off with the &ldquo;Remove Ads&rdquo; purchase described below (the optional videos for coins stay available).
+          The app shows ads from Google AdMob (Google LLC): a small banner below the navigation menu, occasional full-screen ads before a game starts, and short optional videos you can watch for free coins. The banner and full-screen ads can be switched off with the &ldquo;Remove Ads&rdquo; purchase described below (the optional videos for coins stay available).
         </p>
         <p class="text-brand-text mb-3">
           To show ads, Google AdMob may collect and use your device&rsquo;s advertising ID, IP address and information about how the ads perform, and may use cookies or similar technology. Ads are requested as suitable for a general audience. Where the law requires it (for example in the European Economic Area and the United Kingdom), the app first asks for your consent using Google&rsquo;s consent form, and you can change your choice later in Settings under &ldquo;Ad privacy choices&rdquo;. You can also reset or turn off personalised ads in your Android settings (Settings, Google, Ads).
@@ -98,6 +100,32 @@
         </h2>
         <p class="text-brand-text">
           &ldquo;Remove Ads&rdquo; is a one-time purchase handled entirely by Google Play. We never see or store your payment details. The app only learns, from Google Play, that the purchase was made, and remembers that on your phone.
+        </p>
+      </section>
+
+      <!-- Google Play Games (optional) -->
+      <section class="mb-7">
+        <h2 class="text-xl font-bold text-brand-green-dark mb-2.5 flex items-center gap-2.5">
+          <span class="inline-block w-2 h-2 bg-brand-peach rounded-sm flex-shrink-0"></span>
+          Google Play Games (optional)
+        </h2>
+        <p class="text-brand-text mb-3">
+          The first time you open the app it asks whether to use Google Play Games. If you say yes, the app signs you in with your Google account through Google Play Games Services and then:
+        </p>
+        <ul class="list-disc pl-6 space-y-2 text-brand-text mb-3 marker:text-brand-green">
+          <li>
+            saves a backup of your progress (name, avatar, coins, XP, ratings, awards, puzzle progress, finished games and settings) in Google&rsquo;s cloud save, so it can be restored if you change phone or reinstall the app; and
+          </li>
+          <li>
+            sends your ratings and Puzzle Rush scores to Google&rsquo;s leaderboards, where other players can see your Play Games name and your score.
+          </li>
+        </ul>
+        <p class="text-brand-text">
+          This data is stored and handled by Google under
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="text-brand-green-dark font-semibold border-b-2 border-brand-peach hover:text-brand-green transition-colors">
+            Google&rsquo;s privacy policy
+          </a>,
+          tied to your Google account. Chess Ladder has no server and cannot see it. If you say no, nothing is sent. You can turn it off in Settings at any time. To delete the data Google holds, use the Play Games settings in your Google account.
         </p>
       </section>
 
@@ -161,7 +189,6 @@
           </a>
         </div>
       </section>
-
     </article>
 
     <!-- Footer -->
@@ -169,6 +196,5 @@
       &copy; 2026 Chess Ladder &bull; Zearaf Tech
     </footer>
   </main>
-
 </body>
 </html>
